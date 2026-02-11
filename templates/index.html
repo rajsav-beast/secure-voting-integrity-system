@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Voting Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin: auto;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🗳️ Secure Voting Portal</h1>
+    <p>Controlled Research Environment</p>
+
+    <form method="POST" action="/vote">
+        <input type="radio" name="candidate" value="Alice" required> Alice<br><br>
+        <input type="radio" name="candidate" value="Bob"> Bob<br><br>
+        <input type="radio" name="candidate" value="Charlie"> Charlie<br><br><br>
+
+        <button type="submit">Cast Vote</button>
+    </form>
+</div>
+
+<div class="footer">
+    Research Prototype • Integrity & Audit Demonstration
+</div>
+
+</body>
+</html>
